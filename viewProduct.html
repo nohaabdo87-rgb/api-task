@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether Studio — Acoustic Wireless Headphones</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-slate-900 font-sans antialiased min-h-screen d-flex flex-column justify-content-between
+ p-4 ">
+
+      <header >
+        <nav class="py-2 shadow-xl" >
+  <div class="container">
+    <a href="./index.html" class="fs-2xl text-decoration-none fw-bold">EraaSoft</a>
+    <ul class="mb-0 d-flex gap-10 list-unstyled">
+      <li>
+        <a class="fs-lg fw-bold text-decoration-none" href="./index.html">Products</a>
+      </li>
+     
+    </ul>
+  </div>
+</nav>
+    </header>
+    <!-- Main Product Card Container -->
+
+    <main class="max-w-6xl w-full bg-white rounded-3xl shadow-xl shadow-slate-200/60 overflow-hidden border border-slate-100">
+        <!-- Two-Column Grid Layout: Stacks cleanly on mobile/tablet, splits 50/50 on large screens -->
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+            
+            <!-- Left Column: High-Resolution Product Image Showcase -->
+            <div class="relative bg-slate-100 flex items-center justify-center p-6 sm:p-10 lg:p-12 min-h-[380px] sm:min-h-[480px] lg:min-h-[640px]">
+                <!-- Subtle Product Badge -->
+                <span class="absolute top-6 left-6 bg-white/90 backdrop-blur-sm text-slate-800 text-xs font-semibold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-sm">
+                    New Release
+                </span>
+
+                <!-- Main Product Image with Fallback -->
+                <img 
+                    id="product-image"
+                    src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=85" 
+                    onerror="this.onerror=null; this.src='https://placehold.co/800x800/f1f5f9/334155?text=Aether+Pro+Headphones';"
+                    alt="Aether Studio Pro Wireless Headphones" 
+                    class="w-full max-w-md lg:max-w-full h-auto object-cover rounded-2xl shadow-md transition-all duration-500 ease-out transform hover:scale-[1.02]"
+                >
+            </div>
+
+            <!-- Right Column: Product Details & Controls -->
+            <div class="p-6 sm:p-10 lg:p-14 flex flex-col justify-center">
+                
+                <!-- Brand / Category Label -->
+                <div class="text-xs font-bold uppercase tracking-widest text-indigo-600 mb-2">
+                    Aether Audio &bull; Studio Series
+                </div>
+
+                <!-- Product Title -->
+                <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight leading-tight mb-3">
+                    Aether One ANC Wireless
+                </h1>
+
+                <!-- Star Rating & Review Count -->
+                <div class="flex items-center space-x-2 mb-5">
+                    <div class="flex items-center text-amber-400" aria-label="4.9 out of 5 stars">
+                        <!-- 5 Solid Stars -->
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <span class="text-sm font-semibold text-slate-800">4.9</span>
+                    <span class="text-sm text-slate-400">(348 verified reviews)</span>
+                </div>
+
+                <!-- Price -->
+                <div class="flex items-baseline space-x-3 mb-6">
+                    <span id="product-price" class="text-3xl font-bold text-slate-900">$349.00</span>
+                    <span class="text-base text-slate-400 line-through">$399.00</span>
+                    <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">
+                        In Stock
+                    </span>
+                </div>
+
+                <!-- Brief Description -->
+                <p class="text-slate-600 text-base leading-relaxed mb-8">
+                    Precision-engineered acoustic drivers paired with adaptive active noise cancellation. Crafted from anodized aluminum and breathable memory-foam leather for effortless all-day listening with up to 40 hours of battery life.
+                </p>
+
+                <!-- Divider -->
+                <hr class="border-slate-100 mb-7">
+
+                <!-- Color Selector -->
+                <div class="mb-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm font-semibold text-slate-800">Color</span>
+                        <span id="selected-color-label" class="text-sm text-slate-500">Obsidian Black</span>
+                    </div>
+                    <div class="flex items-center space-x-3" role="radiogroup" aria-label="Select Color">
+                        <button 
+                            type="button"
+                            data-color="Obsidian Black"
+                            data-img="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=85"
+                            class="color-btn w-9 h-9 rounded-full bg-slate-900 ring-2 ring-offset-2 ring-indigo-600 transition-all focus:outline-none"
+                            aria-label="Obsidian Black"
+                        ></button>
+                        <button 
+                            type="button"
+                            data-color="Warm Sand"
+                            data-img="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1000&q=85"
+                            class="color-btn w-9 h-9 rounded-full bg-amber-200 border border-slate-300 ring-2 ring-offset-2 ring-transparent hover:ring-slate-300 transition-all focus:outline-none"
+                            aria-label="Warm Sand"
+                        ></button>
+                        <button 
+                            type="button"
+                            data-color="Arctic Silver"
+                            data-img="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1000&q=85"
+                            class="color-btn w-9 h-9 rounded-full bg-slate-300 border border-slate-400 ring-2 ring-offset-2 ring-transparent hover:ring-slate-300 transition-all focus:outline-none"
+                            aria-label="Arctic Silver"
+                        ></button>
+                    </div>
+                </div>
+
+                <!-- Edition / Fit Size Selector -->
+                <div class="mb-8">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-sm font-semibold text-slate-800">Edition</span>
+                        <span class="text-xs text-slate-400">Includes hard-shell travel case</span>
+                    </div>
+                    <div class="grid grid-cols-3 gap-3" role="radiogroup" aria-label="Select Edition">
+                        <button 
+                            type="button" 
+                            data-edition="Standard" 
+                            data-price="349.00"
+                            class="edition-btn py-2.5 px-3 text-sm font-medium rounded-xl border-2 border-indigo-600 bg-indigo-50/50 text-indigo-700 transition-all"
+                        >
+                            Standard
+                        </button>
+                        <button 
+                            type="button" 
+                            data-edition="Studio DAC" 
+                            data-price="399.00"
+                            class="edition-btn py-2.5 px-3 text-sm font-medium rounded-xl border border-slate-200 text-slate-700 hover:border-slate-300 transition-all"
+                        >
+                            Studio DAC
+                        </button>
+                        <button 
+                            type="button" 
+                            data-edition="Pro Bundle" 
+                            data-price="449.00"
+                            class="edition-btn py-2.5 px-3 text-sm font-medium rounded-xl border border-slate-200 text-slate-700 hover:border-slate-300 transition-all"
+                        >
+                            Pro Bundle
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quantity Input & Add to Cart Action Row -->
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <!-- Quantity Stepper -->
+                    <div class="flex items-center justify-between border border-slate-200 rounded-xl px-3 py-2 sm:w-36 bg-slate-50/50">
+                        <button 
+                            type="button" 
+                            id="qty-decrease" 
+                            class="w-9 h-9 flex items-center justify-center rounded-lg text-slate-600 hover:bg-white hover:shadow-sm transition-all font-semibold text-lg"
+                            aria-label="Decrease quantity"
+                        >
+                            &minus;
+                        </button>
+                        <input 
+                            type="number" 
+                            id="qty-input" 
+                            value="1" 
+                            min="1" 
+                            max="10" 
+                            readonly
+                            aria-label="Quantity"
+                            class="w-10 text-center bg-transparent font-semibold text-slate-900 focus:outline-none"
+                        >
+                        <button 
+                            type="button" 
+                            id="qty-increase" 
+                            class="w-9 h-9 flex items-center justify-center rounded-lg text-slate-600 hover:bg-white hover:shadow-sm transition-all font-semibold text-lg"
+                            aria-label="Increase quantity"
+                        >
+                            +
+                        </button>
+                    </div>
+
+                    <!-- Add to Cart Button -->
+                    <button 
+                        type="button" 
+                        id="add-to-cart-btn"
+                        class="flex-1 bg-slate-900 hover:bg-indigo-600 active:scale-[0.99] text-white font-semibold py-3.5 px-6 rounded-xl shadow-lg shadow-slate-900/10 hover:shadow-indigo-600/20 transition-all duration-200 flex items-center justify-center space-x-2"
+                    >
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                        </svg>
+                        <span>Add to Cart</span>
+                    </button>
+                </div>
+
+                <!-- Inline Toast Notification Feedback (Replaces alert()) -->
+                <div 
+                    id="cart-feedback" 
+                    role="status" 
+                    aria-live="polite"
+                    class="hidden mt-4 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium flex items-center justify-between transition-all"
+                >
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span id="cart-feedback-text">Added to cart!</span>
+                    </div>
+                    <button type="button" id="close-feedback" class="text-emerald-600 hover:text-emerald-900 text-xs font-bold uppercase tracking-wider ml-3">
+                        Dismiss
+                    </button>
+                </div>
+
+                <!-- Subtle Value Props Footer -->
+                <div class="mt-8 pt-6 border-t border-slate-100 grid grid-cols-2 gap-4 text-xs text-slate-500">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-4 h-4 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path>
+                        </svg>
+                        <span>Free express shipping</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-4 h-4 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                        </svg>
+                        <span>2-year warranty included</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Interactive Product Controls Script -->
+    <!-- <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // State variables
+            let selectedColor = 'Obsidian Black';
+            let selectedEdition = 'Standard';
+            let currentPrice = '349.00';
+            let quantity = 1;
+
+            // DOM Elements
+            const productImage = document.getElementById('product-image');
+            const colorLabel = document.getElementById('selected-color-label');
+            const colorButtons = document.querySelectorAll('.color-btn');
+            const editionButtons = document.querySelectorAll('.edition-btn');
+            const priceDisplay = document.getElementById('product-price');
+            const qtyInput = document.getElementById('qty-input');
+            const qtyDecrease = document.getElementById('qty-decrease');
+            const qtyIncrease = document.getElementById('qty-increase');
+            const addToCartBtn = document.getElementById('add-to-cart-btn');
+            const cartFeedback = document.getElementById('cart-feedback');
+            const cartFeedbackText = document.getElementById('cart-feedback-text');
+            const closeFeedback = document.getElementById('close-feedback');
+
+            // Color Selection Logic
+            colorButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Reset ring styles on all color buttons
+                    colorButtons.forEach(b => {
+                        b.classList.remove('ring-indigo-600');
+                        b.classList.add('ring-transparent');
+                    });
+
+                    // Highlight active button
+                    btn.classList.remove('ring-transparent');
+                    btn.classList.add('ring-indigo-600');
+
+                    // Update state & UI
+                    selectedColor = btn.dataset.color;
+                    colorLabel.textContent = selectedColor;
+
+                    // Smooth image swap
+                    if (btn.dataset.img) {
+                        productImage.style.opacity = '0.6';
+                        setTimeout(() => {
+                            productImage.src = btn.dataset.img;
+                            productImage.style.opacity = '1';
+                        }, 150);
+                    }
+                });
+            });
+
+            // Edition / Size Selection Logic
+            editionButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Reset styles on all edition buttons
+                    editionButtons.forEach(b => {
+                        b.classList.remove('border-2', 'border-indigo-600', 'bg-indigo-50/50', 'text-indigo-700');
+                        b.classList.add('border', 'border-slate-200', 'text-slate-700');
+                    });
+
+                    // Highlight active edition
+                    btn.classList.remove('border', 'border-slate-200', 'text-slate-700');
+                    btn.classList.add('border-2', 'border-indigo-600', 'bg-indigo-50/50', 'text-indigo-700');
+
+                    // Update state & price
+                    selectedEdition = btn.dataset.edition;
+                    currentPrice = btn.dataset.price;
+                    priceDisplay.textContent = `$${currentPrice}`;
+                });
+            });
+
+            // Quantity Controls
+            qtyDecrease.addEventListener('click', () => {
+                if (quantity > 1) {
+                    quantity--;
+                    qtyInput.value = quantity;
+                }
+            });
+
+            qtyIncrease.addEventListener('click', () => {
+                if (quantity < 10) {
+                    quantity++;
+                    qtyInput.value = quantity;
+                }
+            });
+
+            // Add to Cart Action
+            let feedbackTimeout;
+            addToCartBtn.addEventListener('click', () => {
+                clearTimeout(feedbackTimeout);
+                const total = (parseFloat(currentPrice) * quantity).toFixed(2);
+                cartFeedbackText.textContent = `Added ${quantity}x Aether One (${selectedColor}, ${selectedEdition}) — $${total}`;
+                cartFeedback.classList.remove('hidden');
+
+                // Auto-hide feedback after 5 seconds
+                feedbackTimeout = setTimeout(() => {
+                    cartFeedback.classList.add('hidden');
+                }, 5000);
+            });
+
+            closeFeedback.addEventListener('click', () => {
+                cartFeedback.classList.add('hidden');
+            });
+        });
+    </script> -->
+    <script src="./viewProduct.js"></script>
+</body>
+</html>
